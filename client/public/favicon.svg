@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="MatchIQ">
+  <defs>
+    <radialGradient id="g" cx="30%" cy="25%" r="75%">
+      <stop offset="0%" stop-color="#34d399"/>
+      <stop offset="55%" stop-color="#14b8a6"/>
+      <stop offset="100%" stop-color="#2563eb"/>
+    </radialGradient>
+    <linearGradient id="shine" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0.22"/>
+      <stop offset="1" stop-color="#ffffff" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+
+  <!-- outer ball -->
+  <circle cx="32" cy="32" r="29" fill="url(#g)"/>
+  <circle cx="32" cy="32" r="28" fill="none" stroke="#ffffff" stroke-opacity="0.18" stroke-width="2"/>
+
+  <!-- subtle highlight -->
+  <path d="M12 26c6-12 24-18 40-10 2 1 4 2 6 4-4-8-12-14-22-16C22 2 10 9 6 22c2-1 4-1 6 4z" fill="url(#shine)"/>
+
+  <!-- simplified football patches -->
+  <path d="M32 18l8 6-3 10H27l-3-10 8-6z" fill="#0b1220" fill-opacity="0.75"/>
+  <path d="M23 26l-9 6 3 11 10-2 2-7-6-8z" fill="#0b1220" fill-opacity="0.35"/>
+  <path d="M41 26l9 6-3 11-10-2-2-7 6-8z" fill="#0b1220" fill-opacity="0.35"/>
+  <path d="M27 34l-10 2 6 10 9-6-5-6z" fill="#0b1220" fill-opacity="0.25"/>
+  <path d="M37 34l10 2-6 10-9-6 5-6z" fill="#0b1220" fill-opacity="0.25"/>
+</svg>
+
